@@ -1,3 +1,7 @@
 class employee(models.Model):
       empid=model.IntegerField()
-      empname=model.CharField()
+      empname=model.CharField(max_length=60)
+
+class Student(models.Model):
+      studentid=model.IntegerField()
+      studentname=model.charField(max_length=60)
