@@ -1,0 +1,3 @@
+class student(model.ModelField):
+       studentid=model.IntegerField()
+       studentName=model.charField()
